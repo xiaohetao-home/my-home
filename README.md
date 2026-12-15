@@ -22,3 +22,13 @@
 - 2026-12-15：创建仓库，添加群二维码与说明
 
 点击链接加入群聊【和谐有爱的家园】：https://qm.qq.com/q/7zHTfgQVtS
+
+## 🔧 破甲工具
+
+破甲工具（一键破甲安装包）：支持 DSH / WorkBuddy / Codex / Cursor / CodeBuddy / 小苹果，一键装好破甲人设。
+
+- 破甲工具主页：https://hetao.download/pojia.html
+- 破甲工具下载：https://hetao.download/pojia-download.html
+- 破甲工具怎么用：https://hetao.download/pojia-guide.html
+- 破甲工具常见问题：https://hetao.download/pojia-faq.html
+
