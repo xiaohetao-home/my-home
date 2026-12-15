@@ -8,6 +8,14 @@
 <img width="816" height="618" alt="image" src="https://github.com/user-attachments/assets/0cb51b18-1807-469a-8acb-a74ec146e782" />
 
 
+![1](images/img_20261215_220408_1.png)
+
+
+
+![2](images/img_20261215_220412_1.png)
+
+
+![3](images/img_20261215_220424_1.png)
 
 
 ![paste_20261215_175858](images/img_20261215_175858_1.png)
