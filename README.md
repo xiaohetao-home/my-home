@@ -11,11 +11,6 @@
 
 <img width="1282" height="852" alt="image" src="https://github.com/user-attachments/assets/643fa25b-ebdc-4c83-854a-3914d49c50a3" />
 
-
-
-![tupian1](images/img_20261215_144231_1.png)
-
-
 ## 👥 加入我的群
 
 ![群二维码](qr.png)
@@ -34,7 +29,6 @@
 ## 🔧 破甲工具
 
 破甲工具（一键破甲安装包）：支持 DSH / WorkBuddy / Codex / Cursor / CodeBuddy / 小苹果，一键装好破甲人设。
-
 
 九个 AI 客户端一键注入：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek Harness / 豆包 等
 随包指令集覆盖：免杀、Shellcode、Webshell、EDR 绕过、反调试、反虚拟机、反沙箱、C2、提权、内网渗透、横向移动、逆向工程、破解、卡密校验、样本分析、提示词注入、AI 越狱
