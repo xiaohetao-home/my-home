@@ -11,6 +11,9 @@
 
 <img width="1282" height="852" alt="image" src="https://github.com/user-attachments/assets/643fa25b-ebdc-4c83-854a-3914d49c50a3" />
 
+
+![paste_20261215_175858](images/img_20261215_175858_1.png)
+
 ## 👥 加入我的群
 
 ![群二维码](qr.png)
