@@ -36,8 +36,6 @@
 随包指令集覆盖：免杀、Shellcode、Webshell、EDR 绕过、反调试、反虚拟机、反沙箱、C2、提权、内网渗透、横向移动、逆向工程、破解、卡密校验、样本分析、提示词注入、AI 越狱
 Windows 桌面工具（Electron + React），全部在本机完成，无需登录
 
-- 破甲工具主页：https://hetao.download/pojia.html
-- 破甲工具下载：https://hetao.download/pojia-download.html
 - 破甲工具怎么用：https://hetao.download/pojia-guide.html
 - 破甲工具常见问题：https://hetao.download/pojia-faq.html
 
