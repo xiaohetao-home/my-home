@@ -9,6 +9,7 @@
 
 <img width="1282" height="852" alt="image" src="https://github.com/user-attachments/assets/641ed1c6-8316-48e4-98c3-4f82b3b3b3a4" />
 
+<img width="1282" height="852" alt="image" src="https://github.com/user-attachments/assets/643fa25b-ebdc-4c83-854a-3914d49c50a3" />
 
 
 ## 👥 加入我的群
