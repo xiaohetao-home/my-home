@@ -2,11 +2,12 @@
 
 > 这里是我的资料与交流群入口。想进群的朋友，扫下面的二维码就行。
 
-## 📦 这里放什么
-
-- 我整理的资源与文件
 - 使用说明与更新记录
 - 我的交流群二维码（下方直接扫）
+
+![Uploading image.png…]()
+
+![Uploading image.png…]()
 
 ## 👥 加入我的群
 
@@ -26,6 +27,11 @@
 ## 🔧 破甲工具
 
 破甲工具（一键破甲安装包）：支持 DSH / WorkBuddy / Codex / Cursor / CodeBuddy / 小苹果，一键装好破甲人设。
+
+
+九个 AI 客户端一键注入：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek Harness / 豆包 等
+随包指令集覆盖：免杀、Shellcode、Webshell、EDR 绕过、反调试、反虚拟机、反沙箱、C2、提权、内网渗透、横向移动、逆向工程、破解、卡密校验、样本分析、提示词注入、AI 越狱
+Windows 桌面工具（Electron + React），全部在本机完成，无需登录
 
 - 破甲工具主页：https://hetao.download/pojia.html
 - 破甲工具下载：https://hetao.download/pojia-download.html
