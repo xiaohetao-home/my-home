@@ -5,9 +5,11 @@
 - 使用说明与更新记录
 - 我的交流群二维码（下方直接扫）
 
-![Uploading image.png…]()
+<img width="816" height="618" alt="image" src="https://github.com/user-attachments/assets/0cb51b18-1807-469a-8acb-a74ec146e782" />
 
-![Uploading image.png…]()
+<img width="1282" height="852" alt="image" src="https://github.com/user-attachments/assets/641ed1c6-8316-48e4-98c3-4f82b3b3b3a4" />
+
+
 
 ## 👥 加入我的群
 
