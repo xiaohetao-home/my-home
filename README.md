@@ -8,6 +8,10 @@
 <img width="816" height="618" alt="image" src="https://github.com/user-attachments/assets/0cb51b18-1807-469a-8acb-a74ec146e782" />
 
 
+![paste_20261217_210826](images/img_20261217_210826_1.png)
+
+
+
 ![1](images/img_20261215_220408_1.png)
 
 
@@ -49,5 +53,3 @@ Windows 桌面工具（Electron + React），全部在本机完成，无需登�
 
 - 破甲工具怎么用：https://hetao.download/pojia-guide.html
 - 破甲工具常见问题：https://hetao.download/pojia-faq.html
-
-<!-- auto-sync: 2026-12-17 21:07:52 -->
