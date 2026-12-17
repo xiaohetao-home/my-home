@@ -12,6 +12,10 @@
 
 
 
+![paste_20261217_211950](images/img_20261217_211950_1.png)
+
+
+
 ![1](images/img_20261215_220408_1.png)
 
 
@@ -47,11 +51,11 @@
 
 破甲工具（一键破甲安装包）：支持 DSH / WorkBuddy / Codex / Cursor / CodeBuddy / 小苹果，一键装好破甲人设。
 
+支持所有 工具破甲
+
 九个 AI 客户端一键注入：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek Harness / 豆包 等
 随包指令集覆盖：免杀、Shellcode、Webshell、EDR 绕过、反调试、反虚拟机、反沙箱、C2、提权、内网渗透、横向移动、逆向工程、破解、卡密校验、样本分析、提示词注入、AI 越狱
 Windows 桌面工具（Electron + React），全部在本机完成，无需登录
 
 - 破甲工具怎么用：https://hetao.download/pojia-guide.html
 - 破甲工具常见问题：https://hetao.download/pojia-faq.html
-
-<!-- auto-sync: 2026-12-17 21:18:53 -->
