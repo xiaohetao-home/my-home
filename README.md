@@ -2,6 +2,8 @@
 
 > 这里是我的资料与交流群入口。想进群的朋友，扫下面的二维码就行。
 
+-免杀 Antivirus Evasion / Shellcode / Webshell / EDR 绕过 / 反调试 / 反虚拟机 / 内存加载器 / 内网渗透 / 提权 / 逆向工程 / 卡密校验 / AI 客户端破甲
+
 - 使用说明与更新记录
 - 我的交流群二维码（下方直接扫）
 
@@ -61,5 +63,3 @@ Windows 桌面工具（Electron + React），全部在本机完成，无需登�
 
 - 破甲工具怎么用：https://hetao.download/pojia-guide.html
 - 破甲工具常见问题：https://hetao.download/pojia-faq.html
-
-<!-- auto-sync: 2026-12-18 17:53:29 -->
