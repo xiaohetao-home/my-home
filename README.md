@@ -42,11 +42,9 @@
 
 每天会自动更新  保证每天都是最新能用的
 
-https://share.feijipan.com/s/m5hXEmCE?
 
-https://share.feijipan.com/s/m5hXEmCE?
+![paste_20261219_092043](images/img_20261219_092043_1.png)
 
-https://share.feijipan.com/s/uChXGk2Z?
 
 - 群名：我的交流群
 - 进群说明：扫码后按提示加入，欢迎一起交流
@@ -69,5 +67,3 @@ Windows 桌面工具（Electron + React），全部在本机完成，无需登�
 
 - 破甲工具怎么用：https://hetao.download/pojia-guide.html
 - 破甲工具常见问题：https://hetao.download/pojia-faq.html
-
-<!-- auto-sync: 2026-12-19 09:13:25 -->
