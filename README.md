@@ -68,4 +68,4 @@ Windows 桌面工具（Electron + React），全部在本机完成，无需登�
 - 破甲工具怎么用：https://hetao.download/pojia-guide.html
 - 破甲工具常见问题：https://hetao.download/pojia-faq.html
 
-<!-- auto-sync: 2026-12-20 10:42:51 -->
+<!-- auto-sync: 2026-12-20 10:44:54 -->
